@@ -6,7 +6,6 @@ Stochastic-process tools implemented in Python and C++, built while preparing fo
 - **markov/** — Discrete-time Markov chain (Python): transition-matrix validation, state simulation. C++ version estimates a 3-state (down/up/unchanged) transition matrix from S&P 500 daily closes, 1950–2018 — a simple market-regime model, with n-step probabilities and steady state.
 - **coinflip/** — Bernoulli trials in Python and C++: empirical frequencies vs theoretical probabilities (law of large numbers).
 - **random_walk/** — Random walk (Python) and gambler's-ruin simulation (C++): absorption at 0 / target, empirical winning probability vs theory.
-- **notebooks/** — Exploratory quant strategy notes.
 
 ## Run
 Python: `pip install -r requirements.txt`, then run any module directly, e.g. `python3 markov/markov.py`.
