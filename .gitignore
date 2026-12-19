@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.o
+*.exe
+check
+output
+rw
+coinflip/coinflip
+.ipynb_checkpoints/
+.vscode/
+markov/cpp/data/*.csv
